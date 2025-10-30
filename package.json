@@ -1,5 +1,5 @@
 {
-  "name": "vrchat-mcp",
+  "name": "@iflow-mcp/vrchat-mcp",
   "version": "0.15.0",
   "description": "VRChat MCP Server - Access VRChat API through Model Context Protocol",
   "type": "module",
